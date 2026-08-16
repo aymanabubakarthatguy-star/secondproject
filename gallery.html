@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery | Sweetened by Sof</title>
+<meta name="description" content="Browse cake pops, cakesicles, and custom treats made by Sweetened by Sof.">
+<link rel="icon" href="images/logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Caveat:wght@600;700&family=Nunito+Sans:ital,opsz,wght@0,6..12,400;0,6..12,600;0,6..12,700;0,6..12,800;1,6..12,600&display=swap">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <nav class="nav container">
+    <a href="index.html" class="brand">
+      <img src="images/logo.png" alt="Sweetened by Sof logo">
+      sweetened by sof
+    </a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="reviews.html">Reviews</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <div class="nav-cta">
+      <a href="contact.html" class="btn btn-primary">Order Now</a>
+      <button class="nav-toggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+    </div>
+  </nav>
+</header>
+
+<main>
+  <section class="page-hero">
+    <div class="container">
+      <span class="eyebrow">The Gallery</span>
+      <h1>Sweet things, made to order</h1>
+      <p>A look at what's come out of the kitchen so far. More photos are added after every order — check back often, or follow along on Instagram for the latest.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+      <div class="filter-row">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cakepops">Cake Pops</button>
+        <button class="filter-btn" data-filter="cakesicles">Cakesicles</button>
+        <button class="filter-btn" data-filter="custom">Custom &amp; Themed</button>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item" data-category="cakesicles">
+          <img src="images/cakesicles.png" alt="Chocolate-dipped cakesicles with waffle pattern and rainbow sprinkles">
+          <div class="gallery-caption">Waffle-shell cakesicles</div>
+        </div>
+        <div class="gallery-item" data-category="cakepops">
+          <img src="images/cakepops-sprinkles.png" alt="Cake pops rolled in rainbow nonpareil sprinkles">
+          <div class="gallery-caption">Rainbow sprinkle cake pops</div>
+        </div>
+        <div class="gallery-item placeholder" data-category="custom">
+          <div class="ph-inner">
+            <span class="ph-icon">🎂</span>
+            <p>Custom &amp; themed photos coming soon</p>
+          </div>
+        </div>
+        <div class="gallery-item placeholder" data-category="cakepops">
+          <div class="ph-inner">
+            <span class="ph-icon">🍭</span>
+            <p>More cake pop photos coming soon</p>
+          </div>
+        </div>
+        <div class="gallery-item placeholder" data-category="cakesicles">
+          <div class="ph-inner">
+            <span class="ph-icon">🍫</span>
+            <p>More cakesicle photos coming soon</p>
+          </div>
+        </div>
+        <div class="gallery-item placeholder" data-category="custom">
+          <div class="ph-inner">
+            <span class="ph-icon">✨</span>
+            <p>Got a request? Ask Sof what's possible</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="bg-blush">
+    <div class="container">
+      <div class="cta-banner" style="background:var(--white);border:1.5px solid var(--pink-deep);box-shadow:var(--shadow-sm);">
+        <h2 style="color:var(--mauve-dark);">Don't see what you're picturing?</h2>
+        <p style="color:var(--ink);">Every order is custom — send a message with your idea and Sof will let you know what's possible.</p>
+        <a href="contact.html" class="btn btn-primary">Message Sof</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">sweetened by sof</div>
+        <p style="max-width:32ch;opacity:0.9;">Custom cake pops &amp; cakesicles for life's sweetest moments. Based in Downriver, MI.</p>
+      </div>
+      <div>
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="reviews.html">Reviews</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Get In Touch</h4>
+        <ul>
+          <li><a href="tel:0000000000">(000) 000-0000</a></li>
+          <li><a href="mailto:sweetenedbysof@gmail.com">sweetenedbysof@gmail.com</a></li>
+          <li><a href="https://instagram.com/sweetenedbysof" target="_blank" rel="noopener">@sweetenedbysof</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © 2026 Sweetened by Sof · Downriver, MI
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
